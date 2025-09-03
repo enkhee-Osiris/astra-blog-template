@@ -18,6 +18,7 @@
     "noImplicitThis": true,
     "noUnusedLocals": false,
     "noUnusedParameters": false,
+    "verbatimModuleSyntax": true,
 
     // Module resolution
     "esModuleInterop": true,
@@ -35,7 +36,8 @@
       "@/pages/*": ["src/pages/*"],
       "@/styles/*": ["src/styles/*"],
       "@/utils/*": ["src/utils/*"],
-      "@/content/*": ["src/content/*"]
+      "@/content/*": ["src/content/*"],
+      "@/assets/*": ["src/assets/*"]
     },
 
     // Output options
@@ -55,6 +57,6 @@
     "jsx": "preserve",
     "jsxImportSource": "react"
   },
-  "include": ["src/**/*", "src/**/*.astro", ".astro/types.d.ts"],
-  "exclude": ["dist", "node_modules", ".astro/types.d.ts"]
+  "include": [".astro/types.d.ts", "src/**/*", "src/**/*.astro"],
+  "exclude": ["dist", "node_modules"]
 }

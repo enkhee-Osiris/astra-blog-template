@@ -30,12 +30,10 @@ export default [
         },
       },
     },
-
     plugins: {
-      "import": importPlugin,
+      import: importPlugin,
       prettier,
     },
-
     rules: {
       // Prettier integration
       "prettier/prettier": "error",
@@ -52,6 +50,7 @@ export default [
       "@typescript-eslint/no-inferrable-types": "off",
       "@typescript-eslint/no-non-null-assertion": "warn",
       "@typescript-eslint/no-var-requires": "error",
+      "@typescript-eslint/consistent-type-imports": "error",
 
       ...importPlugin.configs.recommended.rules,
       ...importPlugin.configs.typescript.rules,
@@ -123,6 +122,7 @@ export default [
       "@typescript-eslint/strict-boolean-expressions": "off",
       "@typescript-eslint/prefer-nullish-coalescing": "error",
       "@typescript-eslint/prefer-optional-chain": "error",
+      "@typescript-eslint/consistent-type-imports": "error",
     },
   },
 
