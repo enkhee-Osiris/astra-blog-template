@@ -16,7 +16,9 @@
     "prepare": "husky"
   },
   "lint-staged": {
-    "**/*.{js, mjs, ts, tsx, astro}": ["prettier --write", "eslint --fix"],
+    "**/*.{js,mjs}": ["eslint --fix"],
+    "**/*.{ts,tsx}": ["eslint --fix", "prettier --write"],
+    "**/*.astro": ["eslint --fix", "prettier --write"],
     "**/*.{md,mdx}": ["prettier --write"]
   },
   "dependencies": {
